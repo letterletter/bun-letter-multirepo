@@ -1,0 +1,28 @@
+{
+  "name": "my-monorepo",
+  "workspaces": {
+    "packages": ["packages/*"],
+    "catalog": {
+      "react": "^19.0.0",
+      "react-dom": "^19.0.0",
+      "react-router-dom": "^6.15.0",
+      "@types/react": "^19",
+      "@types/react-dom": "^19",
+      "@types/bun": "latest"
+    },
+    "catalogs": {
+      "testing": {
+        "jest": "30.0.0",
+        "testing-library": "14.0.0"
+      },
+      "build": {
+        "webpack": "5.88.2",
+        "babel": "6.23.0"
+      },
+      "ui": {
+        "tailwind": "4.0.0",
+        "antd": "5.29.2"
+      }
+    }
+  }
+}

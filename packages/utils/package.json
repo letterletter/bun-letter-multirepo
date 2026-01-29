@@ -1,0 +1,9 @@
+{
+  "name": "@letter/utils",
+  "dependencies": {
+    "react": "catalog:"
+  },
+  "devDependencies": {
+    "jest": "catalog:testing"
+  }
+}

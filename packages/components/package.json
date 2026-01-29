@@ -1,0 +1,19 @@
+{
+  "name": "@letter/components",
+   "scripts": {
+    "build": "bun run build.ts"
+  },
+    "main": "esm/index.js",
+  "module": "esm/index.js",
+  "dependencies": {
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "jest": "catalog:testing",
+    "tailwind": "catalog:ui"
+  },
+  "devDependencies": {
+    "@types/bun": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:"
+  }
+}

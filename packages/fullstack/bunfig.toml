@@ -1,0 +1,2 @@
+[server.static]
+# plugins = ["bun-plugin-tailwind"]
